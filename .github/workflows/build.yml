@@ -18,4 +18,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: unstable-tiers-mod
-          path: mod/build/libs/unstable-tiers-1.0.0.jar
+          path: mod/build/libs/*.jar
